@@ -1,0 +1,75 @@
+@import './variables.scss';
+
+.app {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: $spacing-unit * 2;
+
+  &-header {
+    text-align: center;
+    margin-bottom: $spacing-unit * 3;
+
+    h1 {
+      font-size: 3.2em;
+      line-height: 1.1;
+      color: $primary-color;
+      margin-bottom: $spacing-unit;
+    }
+
+    p {
+      font-size: 1.2em;
+      color: lighten($text-color, 20%);
+    }
+  }
+
+  &-main {
+    width: 100%;
+    max-width: 600px;
+  }
+}
+
+.card {
+  padding: $spacing-unit * 2;
+  border-radius: $border-radius;
+  background-color: rgba(255, 255, 255, 0.8);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  text-align: center;
+
+  button {
+    border-radius: $border-radius;
+    border: 1px solid transparent;
+    padding: 0.6em 1.2em;
+    font-size: 1em;
+    font-weight: 500;
+    font-family: inherit;
+    background-color: $primary-color;
+    color: white;
+    cursor: pointer;
+    transition: background-color 0.25s;
+
+    &:hover {
+      background-color: $secondary-color;
+    }
+
+    &:focus,
+    &:focus-visible {
+      outline: 4px auto -webkit-focus-ring-color;
+    }
+  }
+
+  p {
+    margin-top: $spacing-unit;
+    color: lighten($text-color, 10%);
+  }
+
+  code {
+    background-color: rgba(0, 0, 0, 0.05);
+    padding: 0.2em 0.4em;
+    border-radius: 4px;
+    font-family: 'Courier New', monospace;
+  }
+}
+
